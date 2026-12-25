@@ -338,7 +338,8 @@ impl Bar {
         Bar {
             children: Vec::new(),
             packages: root_packages,
-            start: load_icon("/usr/share/icons/places/start-here.png"),
+            // Keep the start-button artwork vector-based; resvg rasterizes it for OrbClient at runtime.
+            start: load_icon_svg("/usr/share/icons/places/start-here.svg", false),
             start_packages,
             category_packages,
             font: Font::find(Some("Sans"), None, None).unwrap(),
