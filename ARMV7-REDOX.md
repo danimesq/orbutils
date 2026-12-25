@@ -21,9 +21,10 @@ tools. These paths must be checked independently.
   backend does not validate the Redox Orbital backend.
 - Verify input, window creation, image/icon paths, display scaling, and startup
   ordering in the ARMv7 desktop session.
-- Preserve the launcher start-button icon lookup at
-  `/usr/share/icons/places/start-here.png`; the corresponding installed
-  resource is provided by `danimesq/orbdata`.
+- Load the launcher start-button artwork from
+  `/usr/share/icons/places/start-here.svg`, provided by `danimesq/orbdata`.
+- Reuse the existing `load_icon_svg()` / `resvg` path so the source remains
+  vector-based and is rasterized in memory for OrbClient.
 
 ## Status
 
